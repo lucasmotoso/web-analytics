@@ -117,6 +117,15 @@
     });
   }
 
+  var parametros = new URLSearchParams(window.location.search);
+  if (parametros.get("inscrito") === "1") {
+    var avisoSucesso = document.getElementById("sucesso");
+    if (avisoSucesso) {
+      avisoSucesso.hidden = false;
+      avisoSucesso.scrollIntoView({ block: "center" });
+    }
+  }
+
   var form = document.getElementById("form-captura");
   var campoNome = document.getElementById("nome");
   var campoEmail = document.getElementById("email");

@@ -338,6 +338,16 @@ ul.confere li:hover::before {
 }
 
 form { margin-bottom: 14px; }
+.sucesso {
+  background: var(--numero-fundo);
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--destaque);
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  margin: 0 0 18px;
+}
 
 .campo { margin-bottom: 16px; }
 
