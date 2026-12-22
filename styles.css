@@ -461,6 +461,66 @@ input[aria-invalid="true"] { border-color: var(--erro); }
 
 .link-cookies:hover { color: var(--texto); }
 
+.rodape-comercial {
+  border-top: 1px solid var(--borda);
+  margin-top: 20px;
+  padding-top: 16px;
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+}
+
+.copyright {
+  color: var(--texto-suave);
+  font-size: 13px;
+  margin: 0;
+}
+
+.rodape-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.rodape-links a {
+  color: var(--texto-suave);
+  font-size: 13.5px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.rodape-links a:hover { color: var(--texto); }
+
+.transparencia {
+  color: var(--texto-suave);
+  font-size: 12.5px;
+  line-height: 1.55;
+  max-width: 52ch;
+  margin: 0;
+}
+
+.texto-legal h2 {
+  font-size: 19px;
+  margin: 26px 0 8px;
+}
+
+.texto-legal p {
+  color: var(--texto-suave);
+  line-height: 1.65;
+  margin: 0 0 10px;
+}
+
+.texto-legal a { color: var(--destaque-claro); }
+
+.voltar {
+  display: inline-block;
+  margin-top: 26px;
+  color: var(--texto-suave);
+  font-size: 14px;
+}
+
 .consentimento {
   position: fixed;
   left: 0;
