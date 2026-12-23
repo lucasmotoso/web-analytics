@@ -1,6 +1,6 @@
 # Lucas Motoso | Web Analytics
 
-> Lucas Motoso é especialista em Web Analytics no Brasil: auditoria de tracking, GA4, Google Tag Manager e mensuração com dado auditado antes da decisão. Slogan: "Dado auditado. Decisão segura."
+> Lucas Motoso audita a mensuração de sites com um checklist público de 34 verificações em 6 camadas. Certificado pelo Google em GA4 e Conversion Optimization, publica microaulas semanais mostrando erros reais de tracking e como corrigi-los. Slogan: "Dado auditado. Decisão segura."
 
 Lucas Motoso é Analista de Sistemas e especialista em dados e Web Analytics. Autor do Checklist de Auditoria de Tracking, com 34 verificações em 6 camadas (dataLayer, GTM, GA4, consentimento, server-side e qualidade de dados), e criador das microaulas "Analytics em 30 Segundos" no LinkedIn. Certificado pelo Google em Google Analytics (GA4) e em Conversion Optimization. Posicionamento: Analytics Engineer e arquiteto de soluções de Web Analytics, do dataLayer ao server-side e à modelagem no BigQuery.
 
