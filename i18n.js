@@ -3,6 +3,8 @@
 
   var CHAVE_IDIOMA = "lang_pref";
   var IDIOMAS = ["pt", "en"];
+  var ENDPOINT_PT = "https://a697537a.sibforms.com/serve/MUIFACB6LOXJU8LDfbCNYM-JY98rHAP7QXNC7bR8n0LHeRgORr8Ss70qVPiDNrEGqEq3qJMuS-eXjd-K5UOdi4weXY_9mbvIFfUfUSlsBfE25YjdE0_t6wN6Y6JRzRBx52S0JArTCqr6ItlWkuPPOCKfiwsoedDR4yOWXlTn-ko_jHlqXT-fj2aqbGR6ZZ-i7jGx9uwS-f_p6SabyA==";
+  var ENDPOINT_EN = "https://a697537a.sibforms.com/serve/MUIFAMXPHdjUOcAwEZpzuROaBplAoa24gKMrSHgogeVFYX5XJu2sSGNlSLWyxAZp7xs9pIr2S1GJhFAmnS9QtETTaq6x6_mnnIt7nTBrzpAQ1tld_kdDn37Wd5q-NzX3SacsIJGq0uhTyayqh9CLAMsUjiEnvSHofjo9MaM6Jkylmws3FYR3B71WxD7vcqTCyZ-tNzeAe3YNGSbdyA==";
 
   var DICIONARIO = {
     pt: {
@@ -267,6 +269,11 @@
     var campoIdioma = document.getElementById("campo-idioma");
     if (campoIdioma) {
       campoIdioma.value = idioma;
+    }
+
+    var formulario = document.getElementById("form-captura");
+    if (formulario) {
+      formulario.setAttribute("action", idioma === "en" ? ENDPOINT_EN : ENDPOINT_PT);
     }
 
     document.querySelectorAll("[data-link-idioma]").forEach(function (elemento) {
