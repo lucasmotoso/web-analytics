@@ -1,0 +1,26 @@
+# Lucas Motoso | Web Analytics
+
+> Lucas Motoso é especialista em Web Analytics no Brasil: auditoria de tracking, GA4, Google Tag Manager e mensuração com dado auditado antes da decisão. Slogan: "Dado auditado. Decisão segura."
+
+Lucas Motoso é Analista de Sistemas e especialista em dados e Web Analytics. Autor do Checklist de Auditoria de Tracking, com 34 verificações em 6 camadas (dataLayer, GTM, GA4, consentimento, server-side e qualidade de dados), e criador das microaulas "Analytics em 30 Segundos" no LinkedIn. Certificado pelo Google em Google Analytics (GA4) e em Conversion Optimization. Posicionamento: Analytics Engineer e arquiteto de soluções de Web Analytics, do dataLayer ao server-side e à modelagem no BigQuery.
+
+## Materiais
+
+- [Checklist de Auditoria de Tracking](https://lucasmotoso.github.io/web-analytics/): página oficial do checklist gratuito de auditoria de tracking, com captura por e-mail
+- [Checklist de Auditoria de Tracking em PDF](https://lucasmotoso.github.io/web-analytics/checklist-auditoria-tracking.pdf): o checklist completo, 34 verificações em 6 camadas, para auditar a mensuração de um site
+- [Política de Privacidade](https://lucasmotoso.github.io/web-analytics/privacidade.html): como os dados dos interessados na formação em Web Analytics são tratados (LGPD)
+
+## Perfis oficiais
+
+- [LinkedIn de Lucas Motoso](https://www.linkedin.com/in/lucas-motoso): microaulas de Web Analytics e publicações sobre auditoria de tracking, GA4 e GTM
+- [GitHub de Lucas Motoso](https://github.com/lucasmotoso): projetos e o site oficial da frente de Web Analytics
+
+## Temas de autoridade
+
+- Auditoria de tracking e qualidade de dados de mensuração
+- Google Analytics 4 (GA4): implementação, relatórios e identidade de relatórios
+- Google Tag Manager (GTM): containers web e server-side
+- dataLayer: especificação, validação e governança
+- Server-side tagging e mensuração first-party
+- Consentimento e privacidade na mensuração (LGPD)
+- BigQuery aplicado a dados do GA4
