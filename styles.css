@@ -692,3 +692,60 @@ input[aria-invalid="true"] { border-color: var(--erro); }
   }
   .revelar { opacity: 1; transform: none; }
 }
+
+.idiomas {
+  position: fixed;
+  top: 18px;
+  left: 18px;
+  z-index: 40;
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  border: 1px solid var(--borda);
+  background: var(--tema-fundo);
+  box-shadow: 0 8px 20px var(--tema-sombra);
+  backdrop-filter: blur(6px);
+  transition: background-color 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.idioma-botao {
+  border: none;
+  background: transparent;
+  color: var(--texto-suave);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.idioma-botao:hover { color: var(--texto); }
+
+.idioma-botao.ativo {
+  background: var(--destaque);
+  color: #FFFFFF;
+}
+
+.idioma-botao.ativo:hover { color: #FFFFFF; }
+
+.idioma-botao:focus-visible {
+  outline: 2px solid var(--palavra-chave);
+  outline-offset: 2px;
+}
+
+.sucesso p { margin: 0 0 8px; }
+
+.sucesso a {
+  color: var(--destaque-claro);
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 560px) {
+  .idiomas { top: 12px; left: 12px; }
+  .idioma-botao { padding: 6px 11px; font-size: 12px; }
+}

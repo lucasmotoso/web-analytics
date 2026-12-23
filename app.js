@@ -1,6 +1,23 @@
 (function () {
   "use strict";
 
+  var RESERVA = {
+    temaClaro: "Ativar tema claro",
+    temaEscuro: "Ativar tema escuro",
+    erroNome: "Informe seu nome.",
+    erroEmail: "Informe um e-mail válido."
+  };
+
+  function t(chave) {
+    if (window.I18N && typeof window.I18N.t === "function") {
+      var valor = window.I18N.t(chave);
+      if (valor) {
+        return valor;
+      }
+    }
+    return RESERVA[chave] || chave;
+  }
+
   var CHAVE_TEMA = "theme_pref";
   var raiz = document.documentElement;
   var botaoTema = document.getElementById("alternar-tema");
@@ -32,7 +49,7 @@
 
   function aplicarTema(tema) {
     raiz.setAttribute("data-theme", tema);
-    botaoTema.setAttribute("aria-label", tema === "claro" ? "Ativar tema escuro" : "Ativar tema claro");
+    botaoTema.setAttribute("aria-label", tema === "claro" ? t("temaEscuro") : t("temaClaro"));
     botaoTema.setAttribute("aria-pressed", tema === "claro" ? "true" : "false");
   }
 
@@ -53,6 +70,10 @@
       }
     });
   }
+
+  document.addEventListener("idioma-alterado", function () {
+    aplicarTema(temaAtual);
+  });
 
   var reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -163,12 +184,12 @@
     var nomeOk = mostrarErro(
       campoNome,
       erroNome,
-      campoNome.value.trim() === "" ? "Informe seu nome." : ""
+      campoNome.value.trim() === "" ? t("erroNome") : ""
     );
     var emailOk = mostrarErro(
       campoEmail,
       erroEmail,
-      padraoEmail.test(campoEmail.value.trim()) ? "" : "Informe um e-mail válido."
+      padraoEmail.test(campoEmail.value.trim()) ? "" : t("erroEmail")
     );
 
     if (!nomeOk || !emailOk) {

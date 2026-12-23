@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Checklist de Auditoria de Tracking de Lucas Motoso. 34 checagens em 6 camadas para auditar a coleta antes de confiar no relatório.">
+<meta name="description" id="meta-descricao" data-i18n-content="metaDescricao" content="Checklist de Auditoria de Tracking de Lucas Motoso. 34 checagens em 6 camadas para auditar a coleta antes de confiar no relatório.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/5BwGMAg8C3JmgGhUvPTy4H8aQdkKZEil/YUKnx+kV0='; style-src 'self'; img-src 'self' data:; form-action 'self' https://*.brevo.com https://*.sibforms.com; base-uri 'self'; frame-ancestors 'none'">
-<title>Checklist de Auditoria de Tracking | Lucas Motoso</title>
+<title data-i18n="tituloPagina">Checklist de Auditoria de Tracking | Lucas Motoso</title>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","description":"Lucas Motoso audita a mensuração de sites com um checklist público de 34 verificações em 6 camadas. Certificado pelo Google em GA4 e Conversion Optimization, publica microaulas semanais mostrando erros reais de tracking e como corrigi-los.","hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Google Analytics Certification (GA4)","recognizedBy":{"@type":"Organization","name":"Google"}},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Conversion Optimization Certification","recognizedBy":{"@type":"Organization","name":"Google"}}],"jobTitle":"Especialista em Web Analytics","knowsAbout":["Web Analytics","Google Analytics 4","Google Tag Manager","Auditoria de tracking","dataLayer","Server-side tagging","BigQuery"],"name":"Lucas Motoso","sameAs":["https://www.linkedin.com/in/lucas-motoso","https://github.com/lucasmotoso"],"url":"https://lucasmotoso.github.io/web-analytics/"}</script>
 <link rel="stylesheet" href="styles.css">
+<script src="i18n.js"></script>
 </head>
 <body>
 <div class="fundo-decor" aria-hidden="true">
@@ -16,100 +17,109 @@
   <span class="grade"></span>
 </div>
 
+<div class="idiomas" role="group" aria-label="Idioma / Language">
+  <button class="idioma-botao ativo" type="button" data-idioma="pt" aria-pressed="true">PT</button>
+  <button class="idioma-botao" type="button" data-idioma="en" aria-pressed="false">EN</button>
+</div>
+
 <button class="botao-tema" id="alternar-tema" type="button" aria-label="Ativar tema claro" aria-pressed="false">
   <svg class="icone-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/></svg>
   <svg class="icone-lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
 </button>
 
 <main class="cartao">
-  <span class="selo revelar">Material gratuito</span>
-  <h1 class="revelar">Checklist de Auditoria de Tracking</h1>
-  <p class="promessa revelar">Antes de confiar no relatório, <span class="chave">audite</span> a coleta.</p>
-  <p class="sub revelar">34 checagens de método, organizadas por camada, para encontrar os erros silenciosos que distorcem os números antes da decisão. Preencha e receba o checklist no seu e-mail.</p>
+  <span class="selo revelar" data-i18n="selo">Material gratuito</span>
+  <h1 class="revelar" data-i18n="titulo">Checklist de Auditoria de Tracking</h1>
+  <p class="promessa revelar" data-i18n-html="promessaHtml">Antes de confiar no relatório, <span class="chave">audite</span> a coleta.</p>
+  <p class="sub revelar" data-i18n="sub">34 checagens de método, organizadas por camada, para encontrar os erros silenciosos que distorcem os números antes da decisão. Preencha e receba o checklist no seu e-mail.</p>
 
   <div class="numeros revelar">
     <div class="numero">
       <span class="numero-valor" data-contador="34">0</span>
-      <span class="numero-rotulo">checagens</span>
+      <span class="numero-rotulo" data-i18n="rotuloChecagens">checagens</span>
     </div>
     <div class="numero">
       <span class="numero-valor" data-contador="6">0</span>
-      <span class="numero-rotulo">camadas</span>
+      <span class="numero-rotulo" data-i18n="rotuloCamadas">camadas</span>
     </div>
     <div class="numero">
       <span class="numero-valor">PDF</span>
-      <span class="numero-rotulo">gratuito</span>
+      <span class="numero-rotulo" data-i18n="rotuloGratuito">gratuito</span>
     </div>
   </div>
 
   <ul class="confere">
-    <li class="revelar">DataLayer e coleta: fila, nomes de eventos e schema de e-commerce</li>
-    <li class="revelar">Google Tag Manager: contêiner, tags pausadas, acionadores e variáveis</li>
-    <li class="revelar">GA4: funil na ordem certa, identidade de relatórios e cross-domain</li>
-    <li class="revelar">Conversões e mídia paga: fonte única, transaction_id e hash sem duplicar</li>
-    <li class="revelar">Consentimento e privacidade: padrão definido, atualização e dado pessoal fora dos parâmetros</li>
-    <li class="revelar">Dados e BigQuery: exportação íntegra, fuso consistente e conferência com o relatório</li>
+    <li class="revelar" data-i18n="confere1">DataLayer e coleta: fila, nomes de eventos e schema de e-commerce</li>
+    <li class="revelar" data-i18n="confere2">Google Tag Manager: contêiner, tags pausadas, acionadores e variáveis</li>
+    <li class="revelar" data-i18n="confere3">GA4: funil na ordem certa, identidade de relatórios e cross-domain</li>
+    <li class="revelar" data-i18n="confere4">Conversões e mídia paga: fonte única, transaction_id e hash sem duplicar</li>
+    <li class="revelar" data-i18n="confere5">Consentimento e privacidade: padrão definido, atualização e dado pessoal fora dos parâmetros</li>
+    <li class="revelar" data-i18n="confere6">Dados e BigQuery: exportação íntegra, fuso consistente e conferência com o relatório</li>
   </ul>
 
-  <p class="sucesso" id="sucesso" hidden>Inscrição registrada. O próximo passo está no seu e-mail: confirme a inscrição e o checklist chega em seguida. Se você acabou de confirmar pelo e-mail, ele já está a caminho da sua caixa de entrada.</p>
+  <div class="sucesso" id="sucesso" hidden>
+    <p data-i18n="sucesso">Inscrição registrada. O próximo passo está no seu e-mail: confirme a inscrição e o checklist chega em seguida. Se você acabou de confirmar pelo e-mail, ele já está a caminho da sua caixa de entrada.</p>
+    <a id="link-pdf" href="checklist-auditoria-tracking.pdf" data-i18n="sucessoPdf">Baixar o checklist agora (PDF)</a>
+  </div>
 
   <form id="form-captura" action="https://a697537a.sibforms.com/serve/MUIFACB6LOXJU8LDfbCNYM-JY98rHAP7QXNC7bR8n0LHeRgORr8Ss70qVPiDNrEGqEq3qJMuS-eXjd-K5UOdi4weXY_9mbvIFfUfUSlsBfE25YjdE0_t6wN6Y6JRzRBx52S0JArTCqr6ItlWkuPPOCKfiwsoedDR4yOWXlTn-ko_jHlqXT-fj2aqbGR6ZZ-i7jGx9uwS-f_p6SabyA==" method="POST" novalidate>
     <div class="campo">
-      <label for="nome">Seu nome</label>
-      <input type="text" id="nome" name="NOME" placeholder="Como posso te chamar?" autocomplete="name" aria-describedby="erro-nome">
+      <label for="nome" data-i18n="rotuloNome">Seu nome</label>
+      <input type="text" id="nome" name="NOME" placeholder="Como posso te chamar?" data-i18n-placeholder="placeholderNome" autocomplete="name" aria-describedby="erro-nome">
       <p class="erro" id="erro-nome" role="alert" hidden></p>
     </div>
     <div class="campo">
-      <label for="email">Seu melhor e-mail</label>
-      <input type="email" id="email" name="EMAIL" placeholder="voce@empresa.com" autocomplete="email" aria-describedby="erro-email">
+      <label for="email" data-i18n="rotuloEmail">Seu melhor e-mail</label>
+      <input type="email" id="email" name="EMAIL" placeholder="voce@empresa.com" data-i18n-placeholder="placeholderEmail" autocomplete="email" aria-describedby="erro-email">
       <p class="erro" id="erro-email" role="alert" hidden></p>
     </div>
     <div class="isca" aria-hidden="true">
-      <label for="empresa_site">Site da empresa</label>
+      <label for="empresa_site" data-i18n="rotuloIsca">Site da empresa</label>
       <input type="text" id="empresa_site" name="empresa_site" tabindex="-1" autocomplete="off">
     </div>
     <div class="isca" aria-hidden="true">
       <input type="text" id="email_address_check" name="email_address_check" value="" tabindex="-1" autocomplete="off">
     </div>
-    <input type="hidden" name="locale" value="pt">
-    <button class="botao-enviar" type="submit">Quero receber o checklist</button>
+    <input type="hidden" id="campo-locale" name="locale" value="pt">
+    <input type="hidden" id="campo-idioma" name="IDIOMA" value="pt">
+    <button class="botao-enviar" type="submit" data-i18n="botaoEnviar">Quero receber o checklist</button>
   </form>
-  <p class="privacidade">Sem spam. Só conteúdo de Web Analytics e o aviso de abertura da formação. Você pode sair da lista quando quiser.</p>
+  <p class="privacidade" data-i18n="notaPrivacidade">Sem spam. Só conteúdo de Web Analytics e o aviso de abertura da formação. Você pode sair da lista quando quiser.</p>
 
   <footer class="rodape">
-    <p class="slogan">Dado auditado. Decisão segura.</p>
-    <p class="assinatura">Analytics sem achismo.</p>
+    <p class="slogan" data-i18n="slogan">Dado auditado. Decisão segura.</p>
+    <p class="assinatura" data-i18n="assinatura">Analytics sem achismo.</p>
     <p class="autor">Lucas Motoso</p>
-    <button class="link-cookies" id="abrir-cookies" type="button">Configurar cookies</button>
+    <button class="link-cookies" id="abrir-cookies" type="button" data-i18n="linkCookies">Configurar cookies</button>
     <div class="rodape-comercial">
-      <p class="copyright">© 2026 Lucas Motoso. Todos os direitos reservados.</p>
-      <nav class="rodape-links" aria-label="Links institucionais">
-        <a href="privacidade.html">Privacidade</a>
+      <p class="copyright" data-i18n="copyright">© 2026 Lucas Motoso. Todos os direitos reservados.</p>
+      <nav class="rodape-links" data-i18n-aria-label="navAria" aria-label="Links institucionais">
+        <a href="privacidade.html" data-link-idioma="privacidade.html" data-i18n="navPrivacidade">Privacidade</a>
         <a href="https://www.linkedin.com/in/lucas-motoso" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:lucasmotoso@gmail.com">Contato</a>
+        <a href="mailto:lucasmotoso@gmail.com" data-i18n="navContato">Contato</a>
       </nav>
-      <p class="transparencia">Conteúdo autoral de Lucas Motoso. Parte da produção conta com apoio de inteligência artificial, sempre com revisão e responsabilidade final do autor.</p>
+      <p class="transparencia" data-i18n="transparencia">Conteúdo autoral de Lucas Motoso. Parte da produção conta com apoio de inteligência artificial, sempre com revisão e responsabilidade final do autor.</p>
     </div>
   </footer>
 </main>
 
-<section class="consentimento" id="consentimento" hidden aria-label="Consentimento de cookies">
+<section class="consentimento" id="consentimento" hidden data-i18n-aria-label="consentAria" aria-label="Consentimento de cookies">
   <div class="consentimento-caixa">
     <div class="consentimento-texto" id="consentimento-visao">
-      <h2>Sua privacidade, sua escolha</h2>
-      <p>Usamos cookies necessários para a página funcionar. Analytics e marketing só entram com a sua permissão, e você pode mudar de ideia quando quiser.</p>
+      <h2 data-i18n="consentTitulo">Sua privacidade, sua escolha</h2>
+      <p data-i18n="consentTexto">Usamos cookies necessários para a página funcionar. Analytics e marketing só entram com a sua permissão, e você pode mudar de ideia quando quiser.</p>
       <div class="consentimento-acoes">
-        <button class="botao botao-primario" id="consent-aceitar" type="button">Aceitar</button>
-        <button class="botao botao-secundario" id="consent-rejeitar" type="button">Rejeitar</button>
-        <button class="botao botao-texto" id="consent-configurar" type="button">Configurar</button>
+        <button class="botao botao-primario" id="consent-aceitar" type="button" data-i18n="consentAceitar">Aceitar</button>
+        <button class="botao botao-secundario" id="consent-rejeitar" type="button" data-i18n="consentRejeitar">Rejeitar</button>
+        <button class="botao botao-texto" id="consent-configurar" type="button" data-i18n="consentConfigurar">Configurar</button>
       </div>
     </div>
     <form class="consentimento-painel" id="consentimento-painel" hidden>
-      <h2>Configurar cookies</h2>
+      <h2 data-i18n="painelTitulo">Configurar cookies</h2>
       <div class="categoria">
         <div class="categoria-info">
-          <span class="categoria-nome">Necessários</span>
-          <span class="categoria-desc">Sempre ativos. Mantêm a página e o formulário funcionando.</span>
+          <span class="categoria-nome" data-i18n="catNecNome">Necessários</span>
+          <span class="categoria-desc" data-i18n="catNecDesc">Sempre ativos. Mantêm a página e o formulário funcionando.</span>
         </div>
         <label class="interruptor travado">
           <input type="checkbox" id="cat-necessarios" checked disabled>
@@ -118,8 +128,8 @@
       </div>
       <div class="categoria">
         <div class="categoria-info">
-          <span class="categoria-nome">Analytics</span>
-          <span class="categoria-desc">Mede visitas e uso da página para melhorar o conteúdo.</span>
+          <span class="categoria-nome" data-i18n="catAnaNome">Analytics</span>
+          <span class="categoria-desc" data-i18n="catAnaDesc">Mede visitas e uso da página para melhorar o conteúdo.</span>
         </div>
         <label class="interruptor">
           <input type="checkbox" id="cat-analytics">
@@ -128,8 +138,8 @@
       </div>
       <div class="categoria">
         <div class="categoria-info">
-          <span class="categoria-nome">Marketing</span>
-          <span class="categoria-desc">Permite medir campanhas e divulgar novos materiais.</span>
+          <span class="categoria-nome" data-i18n="catMktNome">Marketing</span>
+          <span class="categoria-desc" data-i18n="catMktDesc">Permite medir campanhas e divulgar novos materiais.</span>
         </div>
         <label class="interruptor">
           <input type="checkbox" id="cat-marketing">
@@ -137,8 +147,8 @@
         </label>
       </div>
       <div class="consentimento-acoes">
-        <button class="botao botao-primario" id="consent-salvar" type="submit">Salvar escolhas</button>
-        <button class="botao botao-texto" id="consent-voltar" type="button">Voltar</button>
+        <button class="botao botao-primario" id="consent-salvar" type="submit" data-i18n="consentSalvar">Salvar escolhas</button>
+        <button class="botao botao-texto" id="consent-voltar" type="button" data-i18n="consentVoltar">Voltar</button>
       </div>
     </form>
   </div>
